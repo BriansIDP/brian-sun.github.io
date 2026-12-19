@@ -4,6 +4,7 @@
 
 
 <ul>
+<li><strong>[Dec. 2026] </strong>Delighted to receive a UKRI AIRR compute grant as PI, with 10,000 GPU computing resources awarded on the Isambard-AI supercomputer at the University of Bristol.</li>
 <li><strong>[Dec. 2026] </strong>We have one paper accepted at ICLR 2027 and another at CHI 2027! Camera-ready versions are forthcoming. Huge congratulations to all my co-authors!</li>
 <li><strong>[Sep. 2026] </strong>Our paper <a href="https://arxiv.org/abs/2607.11312">SLVMBench: Skill Learning from Video MemorySLVMBench: Skill Learning from Video Memory</a> has been accepted at <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026 E&D Track</a>!</li>
 <li><strong>[Apr. 2026] </strong>We have 3 papers accepted at <a href="https://icml.cc/Conferences/2026">ICML 2026</a>, check them here: <a href="https://icml.cc/virtual/2026/poster/61140">video-SALMONN S</a>, <a href="https://icml.cc/virtual/2026/poster/64737">SALMONN-Guard</a>, <a href="https://icml.cc/virtual/2026/poster/64228">LLM-as-a-jury for Comparative Assessment</a>. Many thanks and congratulations to my co-authors, and see you in Seoul! </li>
